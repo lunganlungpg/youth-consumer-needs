@@ -1,0 +1,5 @@
+check,worked_out,reported,unit,reading
+"Protein need of a man of 65 kg, at 0.83 g per kg",54,54,g a day,agrees
+"Protein need of a woman of 55 kg, at 0.83 g per kg",46,46,g a day,agrees
+Say they know their protein need but do not,30,,"% of adults, at least",derived: 74 minus 44
+Distrust or do not believe sustainability claims,45,,% at most,25 plus 20: more than half said neither
